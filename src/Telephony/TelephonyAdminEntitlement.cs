@@ -21,7 +21,7 @@ namespace Sufficit.Telephony
 
         public override Guid IDRole => Guid.Parse(RoleID);
 
-        public override string Name => "acesso a administração de telefonia";
+        public override string Name => "acesso à configuração de telefonia";
 
         public override string Key => NormalizedKey;
     }

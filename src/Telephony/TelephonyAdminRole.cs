@@ -13,10 +13,10 @@ namespace Sufficit.Telephony
 
         public Guid ID => Guid.Parse(UniqueID);
 
-        public string Name => "Telephony Administrator";
+        public string Name => "Telephony Configuration";
 
         string IRole.NormalizedName => NormalizedName;
 
-        string[] IRole.Filter => new[] { NormalizedName, "administrador de telefonia" };
+        string[] IRole.Filter => new[] { NormalizedName, "configuração de telefonia", "administrador de telefonia", "Telephony Administrator" };
     }
 }

@@ -22,6 +22,19 @@ public struct TelephonyRole : IRole
 `Filter` carries the historical spellings a role has answered to. It exists so
 that renaming the display name never silently drops an existing assignment.
 
+## Customer dial plan editing
+
+Use **Editor do plano de discagem** for the customer role
+`telephony.dialplan.editor`. It derives from the **Atualizar plano de discagem**
+entitlement (`dialplanupdate`) and operates in the granted customer context.
+**Gestor** refers to the internal `manager` role. **Administrador do sistema**
+refers to the global `administrator` role.
+
+Some resources still check the separate **Acesso à configuração de telefonia**
+entitlement, stored as `telephonyadmin`. When documenting a resource, name the
+permission that action checks. The technical key and role aliases remain valid
+for compatibility with existing assignments.
+
 ## Why roles exist at all
 
 Without them, granting is unbearable. A new administrator would need dozens of

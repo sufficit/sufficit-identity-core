@@ -11,7 +11,7 @@ this library, not operational data.
 | `monitorchannels` | `MonitorChannelsEntitlement` | ouvir canais de áudio | `7bc67d43cb9a46d9a9ebcc05561e0618` | — |
 | `phonecalls` | `PhoneCallsEntitlement` | acesso a chamadas | `cf3c66abdb2448b68c284603540286de` | — |
 | `portability` | `PortabilityEntitlement` | gerenciar processos de portabilidade | `fe92165906064c43982f0c3baa5cf90a` | — |
-| `telephonyadmin` | `TelephonyAdminEntitlement` | acesso a administração de telefonia | `09394ab483384662a3d5dd3a75324032` | — |
+| `telephonyadmin` | `TelephonyAdminEntitlement` | acesso à configuração de telefonia | `09394ab483384662a3d5dd3a75324032` | — |
 | `telephonyclient` | `TelephonyClientEntitlement` | acesso ao cliente de telefonia | `825e32b440d44f19833c7663bb9c26f7` | — |
 
 A *self-context* entitlement resolves an empty stored context to the
