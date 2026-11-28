@@ -1,6 +1,6 @@
 # Telephony entitlements
 
-8 entitlement(s). The identifiers below are published constants of
+10 entitlement(s). The identifiers below are published constants of
 this library, not operational data.
 
 | Key | Type | Name | ID | Self-context |
@@ -13,6 +13,8 @@ this library, not operational data.
 | `portability` | `PortabilityEntitlement` | gerenciar processos de portabilidade | `fe92165906064c43982f0c3baa5cf90a` | — |
 | `telephonyadmin` | `TelephonyAdminEntitlement` | acesso à configuração de telefonia | `09394ab483384662a3d5dd3a75324032` | — |
 | `telephonyclient` | `TelephonyClientEntitlement` | acesso ao cliente de telefonia | `825e32b440d44f19833c7663bb9c26f7` | — |
+| `telephony.monitor` | `TelephonyMonitorEntitlement` | Telephony supervision | `01a0a0d2df417684ba3d0071c9c7d60d` | — |
+| `telephony.panel` | `TelephonyPanelEntitlement` | Telephony panel | `01a0a0d2df417684ba3d007070e11d20` | — |
 
 A *self-context* entitlement resolves an empty stored context to the
 principal's own identifier — read the empty value as *their own*, never as
