@@ -1,6 +1,6 @@
 # Entitlement catalogue
 
-40 entitlements across 10 feature areas. Each product owns its own
+42 entitlements across 10 feature areas. Each product owns its own
 vocabulary: an entitlement means nothing outside the feature that defines it,
 which is why they are grouped this way instead of flattened into one hierarchy.
 
@@ -15,7 +15,7 @@ which is why they are grouped this way instead of flattened into one hierarchy.
 | [Provisioning](provisioning.md) | 3 |
 | [Relationship](relationship.md) | 2 |
 | [Sales](sales.md) | 7 |
-| [Telephony](telephony.md) | 10 |
+| [Telephony](telephony.md) | 12 |
 
 ## Adding one
 

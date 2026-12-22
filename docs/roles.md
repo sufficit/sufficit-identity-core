@@ -26,7 +26,12 @@ that renaming the display name never silently drops an existing assignment.
 
 Use **Editor do plano de discagem** for the customer role
 `telephony.dialplan.editor`. It derives from the **Atualizar plano de discagem**
-entitlement (`dialplanupdate`) and operates in the granted customer context.
+entitlement (`telephony.dialplan.update`) and operates in the granted customer context.
+The read alias `dialplanupdate` keeps previously issued tokens valid. Write only
+`telephony.dialplan.update`. Both spellings resolve to the same entitlement ID,
+role and context. Changing the destination of an existing DID within that
+customer is a dial plan edit.
+
 **Gestor** refers to the internal `manager` role. **Administrador do sistema**
 refers to the global `administrator` role.
 

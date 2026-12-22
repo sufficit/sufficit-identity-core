@@ -84,8 +84,8 @@ do piloto aceitam `0x2E`). Role global `administrator` intocado.
 | `clientadmin` | `sales.client.read` + `sales.client.write` | legado `Clientes.aspx` |
 | `provisioningadmin` | `provisioning.read` + `provisioning.write` | `ProvisioningController` (todas) |
 
-- `audioupdate` vira `audio.update` na mesma janela (verbo consistente); `dialplanupdate`,
-  `monitorchannels` etc. seguem **fora de escopo** (não têm admin; já são granulares — uniformização de
+- `audioupdate` vira `audio.update` na mesma janela (verbo consistente); o plano de discagem já usa `telephony.dialplan.update` com alias de leitura.
+- `monitorchannels` e outras chaves seguem **fora de escopo** (não têm admin; já são granulares — uniformização de
   verbos opcional na fase 3).
 - Split do `telephonyadmin`: cada concessão antiga `telephonyadmin:X` vira **5 linhas**
   (did.read/did.write/endpoint.write/cost.read/cost.write:X) — ~120 linhas para 24 usuários. Alias de

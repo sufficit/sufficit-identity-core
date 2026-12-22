@@ -54,7 +54,7 @@ Varridos: sufficit-endpoints, sufficit-blazor, sufficit-web, sufficit-standard, 
 | `audioupdate` | AudioUpdate | `b327fb38…2d5` | **1034** | concessão Wizard + legado `Audio.aspx:56` (acessos) |
 | `audioadmin` ⚠️ | AudioAdmin | `d05f3e2b…4e6f` | 119 | legado `Audio.aspx:44` (permissão de incluir) |
 | `bankbillet` | BankSlip | `1cea282f…2b27` | 46 | ThrowIfUnauthorized LegacyBankSlip + ContextView BankSlipDashboard |
-| `dialplanupdate` | DialPlanUpdate | `2c248f08…486d` | 57 | o mais espalhado: ThrowIfUnauthorized×5 (WhatsApp, CallDispatch, CallForward, IVR), HasEntitlement×8 (Zabbix, ACD), ContextView×2, EntitlementRequirement×1 |
+| `telephony.dialplan.update` (anteriormente `dialplanupdate`) | DialPlanUpdate | `2c248f08…486d` | 57 | o mais espalhado: ThrowIfUnauthorized×5 (WhatsApp, CallDispatch, CallForward, IVR), HasEntitlement×8 (Zabbix, ACD), ContextView×2, EntitlementRequirement×1 |
 | `monitorchannels` | MonitorChannels | `7bc67d43…0618` | 32 | — sem enforcement nos varridos (RoleID=TelephonySupervisorRole) |
 | `telephonyadmin` ⚠️ | TelephonyAdmin | `09394ab4…4032` | 24 | ContextView×6 (DID Dashboard, IVR, ACD, Calls, PhoneSetup, Free), EntitlementRequirement (DID, EndPoint/Aliases), ThrowIfUnauthorized (DID/ByContext no branch do piloto) |
 | `aiuser` | AIUser | `12aca70d…3260` | 30 (+5 `directive`) | — nos varridos; concedido por escopo `ai.bridge` (consumidor: sufficit-ai) |

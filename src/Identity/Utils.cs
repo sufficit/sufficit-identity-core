@@ -15,6 +15,7 @@ namespace Sufficit.Identity
         public static UserPolicy ToUserPolicy(string key, string context)
         {
             if (!Guid.TryParse(context, out Guid IDContext)) throw new ArgumentException($"invalid context guid format: {context}", nameof(context));
+            key = LegacyEntitlementKeys.Resolve(key);
             var entitlement = Sufficit.Identity.Entitlement.Enumerator.FirstOrDefault(s => s.Key == key);
             if (entitlement == null) throw new ArgumentException($"entitlement key not found: {key}", nameof(key));
 
